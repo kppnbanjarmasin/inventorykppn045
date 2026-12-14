@@ -2,24 +2,24 @@
   "name": "Bon Barang 045 — Inventory KPPN Banjarmasin",
   "short_name": "Bon Barang 045",
   "description": "Sistem Inventory & Permintaan Barang KPPN Tipe A1 Banjarmasin",
-  "start_url": "./index.html",
-  "scope": "./",
+  "start_url": "/inventorykppn045/index.html",
+  "scope": "/inventorykppn045/",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#0b1736",
   "theme_color": "#1d4ed8",
   "icons": [
     {
-      "src": "./icon-192.png",
+      "src": "/inventorykppn045/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     },
     {
-      "src": "./icon-512.png",
+      "src": "/inventorykppn045/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     }
   ]
 }
